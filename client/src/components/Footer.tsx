@@ -1,18 +1,20 @@
-import { BikeIcon } from "lucide-react";
+import { ShoppingBagIcon } from "lucide-react";
 import { Link } from "react-router-dom";
 import { footerData } from "../assets/assets";
 
 export function Footer() {
   return (
-    <footer className="bg-app-green text-white">
+    <footer className="bg-neutral-950 text-white">
       <div className="max-w-7xl mx-auto px-4 sm-px-6 lg:px-8 py-12">
         {/* Topo */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Marca */}
           <div>
             <Link to="/" className="flex items-center gap-2 mb-4">
-              <BikeIcon className="size-6 text-white" />
-              <span>{footerData.brand.name}</span>
+              <span className="size-9 rounded-xl bg-app-orange text-white flex-center">
+                <ShoppingBagIcon className="size-5" />
+              </span>
+              <span className="font-semibold">{footerData.brand.name}</span>
             </Link>
 
             <p className="text-sm text-white/70 mb-4">
@@ -84,7 +86,7 @@ export function Footer() {
         </div>
 
         {/* Rodapé */}
-        <div className="border-t border-white/0 mt-10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+        <div className="border-t border-white/15 mt-10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-xs text-white/50">
             {footerData.bottom.copyright}
           </p>

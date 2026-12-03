@@ -2,16 +2,17 @@
 @import "tailwindcss";
 
 @theme {
-  --color-app-green: #1b3022;
-  --color-app-green-light: #2d4a35;
-  --color-app-green-lighter: #3d6b4a;
-  --color-app-orange: #f97316;
-  --color-app-orange-dark: #ea580c;
-  --color-app-cream: #faf7f2;
-  --color-app-cream-dark: #f0ebe3;
-  --color-app-text: #1b3022;
-  --color-app-text-light: #6b7280;
-  --color-app-border: #e5e7eb;
+  --color-app-green: #211d1b;
+  --color-app-green-light: #39312d;
+  --color-app-green-lighter: #6d5549;
+  --color-app-orange: #c62828;
+  --color-app-orange-dark: #a61f24;
+  --color-app-gold: #e4ad32;
+  --color-app-cream: #faf7f1;
+  --color-app-cream-dark: #f1e9dc;
+  --color-app-text: #29231f;
+  --color-app-text-light: #746b63;
+  --color-app-border: #e8e0d6;
   --color-app-success: #22c55e;
   --color-app-error: #ef4444;
   --color-app-warning: #f59e0b;
@@ -26,6 +27,11 @@ body {
   background-color: var(--color-app-cream);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  color: #fff;
+  background: var(--color-app-orange);
 }
 
 /* Scrollbar */

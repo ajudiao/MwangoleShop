@@ -3,14 +3,14 @@ import { MailIcon } from "lucide-react";
 
 export function Newsletter() {
   return (
-    <section className="bg-white py-18 px-4 sm:px-6 lg:px-8 rounded-3xl mx-auto shadow-xs mb-20">
+    <section className="bg-white py-16 px-4 sm:px-6 lg:px-8 rounded-3xl mx-auto shadow-sm border border-app-border mb-20">
       <div className="max-w-2xl mx-auto text-center">
-        <div className="size-16 bg-white flex-center mx-auto mb-6 shadow">
-          <MailIcon className="size-8 text-app-green" strokeWidth={1.5} />
+        <div className="size-16 bg-red-50 rounded-2xl flex-center mx-auto mb-6">
+          <MailIcon className="size-8 text-app-orange" strokeWidth={1.5} />
         </div>
 
-        <h2 className="text-3xl font-semibold text-app-green mb-4"> Subscreve ao nosso boletim informativo</h2>
-        <p className="text-app-text-light mb-8 text-base"> Recebe as últimas promoções, novidades de produtos e ofertas exclusivas diretamente no teu email.</p>
+        <h2 className="text-2xl sm:text-3xl font-semibold text-app-green mb-4">Novidades fresquinhas, no seu email</h2>
+        <p className="text-app-text-light mb-8 text-base">Receba novidades, inspiração para a sua mesa e ofertas especiais da MwangoléShop.</p>
 
         <form onSubmit={(e) => e.preventDefault() } className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
             <input type="email" placeholder="Digite o seu email" className="flex-1 px-5 py-3.5 rounded-xl border border-app-border focus:border-app-green focus:ring bg-white text-sm transition-all" required />

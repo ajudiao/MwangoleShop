@@ -1,6 +1,5 @@
 import {
   ArrowRightIcon,
-  BikeIcon,
   ChevronDownIcon,
   LogOutIcon,
   MapPinIcon,
@@ -8,6 +7,7 @@ import {
   PackageIcon,
   SearchIcon,
   ShieldIcon,
+  ShoppingBagIcon,
   ShoppingCartIcon,
   UserIcon,
   XIcon,
@@ -47,14 +47,17 @@ export function NavBar() {
   }
   
   return (
-    <nav className="bg-white sticky top-0 z-100 border-b border-app-border">
+    <nav className="bg-white/95 backdrop-blur-md sticky top-0 z-100 border-b border-app-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 gap-4">
         {/* Logo */}
         <Link
           to="/"
-          className="flex items-center gap-2 text-[22px] font-medium shrink-0"
+          className="flex items-center gap-2.5 text-[20px] sm:text-[22px] font-semibold tracking-tight shrink-0"
         >
-          <BikeIcon size={24} /> MwangoléShop
+          <span className="size-9 rounded-xl bg-app-orange text-white flex-center shadow-sm shadow-app-orange/20">
+            <ShoppingBagIcon size={19} />
+          </span>
+          <span>Mwangolé<span className="text-app-orange">Shop</span></span>
         </Link>
 
         <div className="w-full flex items-center justify-end gap-4 lg:gap-10">
@@ -77,7 +80,7 @@ export function NavBar() {
                 placeholder="Pesquisar por produtos"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-8 p-2 bg-orange-50 rounded-full ring ring-app-orange/15 focus:ring-app-orange/30"
+                className="w-full pl-8 p-2 bg-app-cream rounded-full ring ring-app-border focus:ring-app-orange/30"
               />
             </div>
           </form>
@@ -104,7 +107,7 @@ export function NavBar() {
                   className="flex items-center gap-2 p-2"
                   onClick={() => setUserMenuOpen(!userMenuOpen)}
                 >
-                  <div className="size-7 rounded-full bg-green-950 text-white flex-center">
+                  <div className="size-7 rounded-full bg-app-orange text-white flex-center">
                     {user.name.charAt(0).toUpperCase()}
                   </div>
 
@@ -114,7 +117,7 @@ export function NavBar() {
                 <div className="flex-center gap-2">
                   <Link
                     to="/login"
-                    className="hidden md:flex items-center gap-2 px-4 py-2 text-sm font-medium text-white bg-green-950 rounded-full hover:bg-app-green-light transition-colors"
+                    className="hidden md:flex items-center gap-2 px-4 py-2 text-sm font-medium text-white bg-app-orange rounded-full hover:bg-app-orange-dark transition-colors"
                   >
                     <UserIcon size={16} /> Entrar
                   </Link>

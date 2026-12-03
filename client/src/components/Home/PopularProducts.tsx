@@ -42,9 +42,10 @@ export function PopularProducts() {
       <div className="max-w-7xl mx-auto">
         <div className="flex items-center justify-between mb-8">
           <div>
-            <h2 className="text-2xl font-semibold">Produtos Popular</h2>
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-app-orange mb-2">Boas escolhas</p>
+            <h2 className="text-2xl sm:text-3xl font-semibold tracking-tight">Mais procurados</h2>
             <p className="text-sm text-app-text-light mt-1">
-              Produtos mais bem avaliados desta temporada
+              Descubra os favoritos da comunidade MwangoléShop.
             </p>
           </div>
 

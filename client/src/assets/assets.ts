@@ -32,28 +32,28 @@ export const categoriesData = [
 ];
 
 export const heroSectionData = {
-    description: "Alimentos frescos e orgânicos entregues diretamente das quintas locais até à sua porta. Qualidade que você pode saborear, conveniência que você merece.",
+    description: "Encontre os essenciais do dia a dia e sabores que nos aproximam. Faça as suas compras com facilidade e receba tudo com o cuidado que merece.",
     hero_image: hero_bg,
     hero_features: [
-        { icon: TruckIcon, title: "Entrega Grátis", desc: "Pedidos acima de $20" },
-        { icon: LeafIcon, title: "100% Orgânico", desc: "Produtos certificados" },
-        { icon: ClockIcon, title: "Mesmo Dia", desc: "Entrega expressa" },
-        { icon: ShieldCheckIcon, title: "Pagamento Seguro", desc: "Checkout seguro" },
+        { icon: TruckIcon, title: "Entrega conveniente", desc: "Acompanhe o seu pedido" },
+        { icon: LeafIcon, title: "Produtos selecionados", desc: "Qualidade para o seu dia" },
+        { icon: ClockIcon, title: "Compras simples", desc: "Do carrinho à sua porta" },
+        { icon: ShieldCheckIcon, title: "Pagamento seguro", desc: "Compre com confiança" },
     ],
 };
 
 export const deliveryPartnerLoginImage = "https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=200";
 
 export const appPromoBannerData = {
-    title: "Obtenha alimentos frescos em minutos",
-    description: "Baixe o aplicativo MwangoleShop para ofertas exclusivas, rastreamento em tempo real e a seleção mais fresca entregue direto na sua porta.",
+    title: "Angola à sua mesa, com toda a comodidade",
+    description: "Descubra produtos para o dia a dia e encontre as suas novas escolhas favoritas. A MwangoléShop está sempre à distância de um clique.",
 };
 
 export const footerData = {
     brand: {
-        name: "Instacart",
+        name: "MwangoléShop",
         description:
-            "Levamos produtos frescos e orgânicos diretamente das quintas locais até à sua porta. Alimente a sua casa com o melhor que a natureza oferece.",
+            "A sua mercearia online, feita para o dia a dia em Angola. Encontre o que precisa e receba as suas compras com comodidade.",
         socials: [
             { icon: SiFacebook, link: "#" },
             { icon: SiX, link: "#" },
@@ -89,7 +89,7 @@ export const footerData = {
     ],
 
     bottom: {
-        copyright: "© 2026 Greatstack. Todos os direitos reservados.",
+        copyright: "© 2026 MwangoléShop. Todos os direitos reservados.",
         links: [
             { label: "Política de Privacidade", href: "#" },
             { label: "Termos de Serviço", href: "#" },
